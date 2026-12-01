@@ -4,17 +4,192 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Brand Identity | Simple 5-Column Grid</title>
+    <title>Branding &amp; Identity Gallery | Drakens</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <!-- CSS -->
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <!-- Simple Grid Container -->
-    <main class="gallery-container">
-        <!-- Cards JS ke through yahan aayenge -->
+    <!-- Vertical Section Indicator -->
+    <nav class="section-indicator" id="section-indicator" aria-label="Section navigation">
+        <button class="indicator-dot active" data-index="0" aria-label="Section 1: Branding &amp; Identity">
+            <span class="indicator-tooltip">01 BRANDING &amp; IDENTITY</span>
+        </button>
+        <button class="indicator-dot" data-index="1" aria-label="Section 2: Logo &amp; Mark Design">
+            <span class="indicator-tooltip">02 LOGO &amp; MARKS</span>
+        </button>
+        <button class="indicator-dot" data-index="2" aria-label="Section 3: Visual Systems &amp; Typography">
+            <span class="indicator-tooltip">03 VISUAL SYSTEMS</span>
+        </button>
+        <button class="indicator-dot" data-index="3" aria-label="Section 4: Packaging &amp; Print Collateral">
+            <span class="indicator-tooltip">04 PACKAGING &amp; PRINT</span>
+        </button>
+        <button class="indicator-dot" data-index="4" aria-label="Section 5: Brand Guidelines &amp; Rollouts">
+            <span class="indicator-tooltip">05 GUIDELINES &amp; ROLLOUTS</span>
+        </button>
+    </nav>
+
+    <!-- Main Content Layout -->
+    <main class="gallery-wrapper">
+
+        <!-- SECTION 01: BRANDING & IDENTITY -->
+        <section class="gallery-section is-visible" id="section-branding" data-index="0">
+            <!-- Horizontal Image Grid / Carousel -->
+            <div class="carousel-container" id="carousel-track">
+                <!-- Sections will be injected here via JavaScript -->
+            </div>
+
+            <!-- Arrow Controls -->
+            <div class="carousel-controls">
+                <button class="arrow-btn" id="prev-btn" aria-label="Previous">&larr;</button>
+                <button class="arrow-btn" id="next-btn" aria-label="Next">&rarr;</button>
+            </div>
+
+            <!-- Bottom Large Text Section -->
+            <div class="bottom-footer">
+                <div class="footer-line"></div>
+                <div class="footer-content">
+                    <div class="big-number">01</div>
+                    <div class="big-title">BRANDING &amp; IDENTITY</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 02: LOGO & MARK DESIGN -->
+        <section class="gallery-section" id="section-logos" data-index="1">
+            <!-- Horizontal Image Grid / Carousel -->
+            <div class="carousel-container" id="carousel-track-2">
+                <!-- Sections will be injected here via JavaScript -->
+            </div>
+
+            <!-- Arrow Controls -->
+            <div class="carousel-controls">
+                <button class="arrow-btn" id="prev-btn-2" aria-label="Previous">&larr;</button>
+                <button class="arrow-btn" id="next-btn-2" aria-label="Next">&rarr;</button>
+            </div>
+
+            <!-- Bottom Large Text Section -->
+            <div class="bottom-footer">
+                <div class="footer-line"></div>
+                <div class="footer-content">
+                    <div class="big-number">02</div>
+                    <div class="big-title">LOGO &amp; MARK DESIGN</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 03: VISUAL SYSTEMS & TYPOGRAPHY -->
+        <section class="gallery-section" id="section-visual-systems" data-index="2">
+            <!-- Horizontal Image Grid / Carousel -->
+            <div class="carousel-container" id="carousel-track-3">
+                <!-- Sections will be injected here via JavaScript -->
+            </div>
+
+            <!-- Arrow Controls -->
+            <div class="carousel-controls">
+                <button class="arrow-btn" id="prev-btn-3" aria-label="Previous">&larr;</button>
+                <button class="arrow-btn" id="next-btn-3" aria-label="Next">&rarr;</button>
+            </div>
+
+            <!-- Bottom Large Text Section -->
+            <div class="bottom-footer">
+                <div class="footer-line"></div>
+                <div class="footer-content">
+                    <div class="big-number">03</div>
+                    <div class="big-title">VISUAL SYSTEMS &amp; TYPOGRAPHY</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 04: PACKAGING & PRINT COLLATERAL -->
+        <section class="gallery-section" id="section-packaging" data-index="3">
+            <!-- Horizontal Image Grid / Carousel -->
+            <div class="carousel-container" id="carousel-track-4">
+                <!-- Sections will be injected here via JavaScript -->
+            </div>
+
+            <!-- Arrow Controls -->
+            <div class="carousel-controls">
+                <button class="arrow-btn" id="prev-btn-4" aria-label="Previous">&larr;</button>
+                <button class="arrow-btn" id="next-btn-4" aria-label="Next">&rarr;</button>
+            </div>
+
+            <!-- Bottom Large Text Section -->
+            <div class="bottom-footer">
+                <div class="footer-line"></div>
+                <div class="footer-content">
+                    <div class="big-number">04</div>
+                    <div class="big-title">PACKAGING &amp; PRINT COLLATERAL</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 05: BRAND GUIDELINES & ROLLOUTS -->
+        <section class="gallery-section" id="section-guidelines" data-index="4">
+            <!-- Horizontal Image Grid / Carousel -->
+            <div class="carousel-container" id="carousel-track-5">
+                <!-- Sections will be injected here via JavaScript -->
+            </div>
+
+            <!-- Arrow Controls -->
+            <div class="carousel-controls">
+                <button class="arrow-btn" id="prev-btn-5" aria-label="Previous">&larr;</button>
+                <button class="arrow-btn" id="next-btn-5" aria-label="Next">&rarr;</button>
+            </div>
+
+            <!-- Bottom Large Text Section -->
+            <div class="bottom-footer">
+                <div class="footer-line"></div>
+                <div class="footer-content">
+                    <div class="big-number">05</div>
+                    <div class="big-title">BRAND GUIDELINES &amp; ROLLOUTS</div>
+                </div>
+            </div>
+        </section>
+
     </main>
 
+    <!-- HIDDEN GRID MODAL (Pops up when a section card is clicked) -->
+    <div class="grid-modal" id="grid-modal">
+        <div class="modal-header-wrapper">
+            <div class="modal-header">
+                <div class="modal-header-left">
+                    <div class="modal-title" id="modal-title">CATEGORY NAME</div>
+                    <div class="modal-subtitle" id="modal-subtitle">SUBTITLE</div>
+                </div>
+                <button class="close-btn" id="close-modal-btn" aria-label="Close modal">&times;</button>
+            </div>
+            <!-- Category Navigation Tabs (Visible when item has categories) -->
+            <nav class="modal-category-nav" id="modal-category-nav" aria-label="Category filter tabs"></nav>
+        </div>
+        <!-- Inner cards with swipeable multiple images will be loaded here -->
+        <div class="modal-grid-content" id="modal-grid-content">
+            <!-- Sub-cards or Category Sections generated by JS -->
+        </div>
+    </div>
+
+    <!-- FULLSCREEN LIGHTBOX (For full-size swipeable image preview) -->
+    <div class="lightbox-modal" id="lightbox-modal" aria-hidden="true">
+        <div class="lightbox-header">
+            <div class="lightbox-info" id="lightbox-info">BRANDING DETAIL</div>
+            <button class="lightbox-close" id="lightbox-close" aria-label="Close lightbox">&times;</button>
+        </div>
+        <div class="lightbox-slider" id="lightbox-slider">
+            <div class="lightbox-track" id="lightbox-track">
+                <!-- Slides loaded dynamically -->
+            </div>
+            <button class="lightbox-arrow prev" id="lightbox-prev" aria-label="Previous image">&#10094;</button>
+            <button class="lightbox-arrow next" id="lightbox-next" aria-label="Next image">&#10095;</button>
+            <div class="lightbox-counter" id="lightbox-counter">1 / 1</div>
+        </div>
+    </div>
+
+    <!-- Script -->
     <script src="script.js"></script>
 </body>
 
