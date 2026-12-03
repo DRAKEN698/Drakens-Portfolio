@@ -13,11 +13,13 @@ document.addEventListener("DOMContentLoaded", () => {
 
   // 1. Section 01: BRANDING & IDENTITY
   const brandingIdentityImages = [
-    { src: "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?q=80&w=800&auto=format&fit=crop" },
-    { src: "https://images.unsplash.com/photo-1497215728101-856f4ea42174?q=80&w=800&auto=format&fit=crop" },
-    { src: "https://images.unsplash.com/photo-1627384113743-6bd5a479fffd?q=80&w=800&auto=format&fit=crop" },
-    { src: "https://images.unsplash.com/photo-1509042239860-f550ce710b93?q=80&w=800&auto=format&fit=crop" },
-    { src: "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?q=80&w=800&auto=format&fit=crop" },
+    { src: "Fast Food/PIZZA RO Retro Brand Identity Board.png" },
+    { src: "Fast Food/Apna Samosa Brand Identity Board.png" },
+    { src: "Fast Food/Food Zilla Brand Identity Poster.png" },
+    { src: "Fast Food/Frizzle Brand Board in Maroon Accents.png" },
+    {
+      src: "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?q=80&w=800&auto=format&fit=crop",
+    },
   ];
 
   // 2. Section 02: LOGO & MARK DESIGN
