@@ -17,9 +17,7 @@ document.addEventListener("DOMContentLoaded", () => {
     { src: "Fast Food/Apna Samosa Brand Identity Board.png" },
     { src: "Fast Food/Food Zilla Brand Identity Poster.png" },
     { src: "Fast Food/Frizzle Brand Board in Maroon Accents.png" },
-    {
-      src: "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?q=80&w=800&auto=format&fit=crop",
-    },
+    { src: "Fast Food/Vada Adda Character Logo Brand Board.png",},
   ];
 
   // 2. Section 02: LOGO & MARK DESIGN
