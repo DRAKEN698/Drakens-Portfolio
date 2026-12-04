@@ -1685,7 +1685,7 @@ ul {
   border-radius: 8px; /* Slight rounding to match image */
   overflow: hidden;
   position: relative;
-  aspect-ratio: 4 / 5; /* Perfect squares just like the reference */
+  aspect-ratio: 1 / 1; /* Perfect squares just like the reference */
   background-color: #111111; /* Fallback dark background */
   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
   transform: translateZ(0); /* Hardware acceleration */
@@ -2766,6 +2766,10 @@ ul {
   opacity: 1;
   z-index: 2;
   animation: ai-card-zoom 1.2s linear forwards; /* स्पीड अब 1.2s हो गई है */
+}
+
+.portfolio__card[data-category="brand-identity"] {
+  aspect-ratio: 3 / 4 !important;
 }
 
 .portfolio__card[data-category="youtube-thumbnail"] {

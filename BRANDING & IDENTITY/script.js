@@ -22,20 +22,23 @@ document.addEventListener("DOMContentLoaded", () => {
 
   // 2. Section 02: LOGO & MARK DESIGN
   const logoMarkDesignImages = [
-    { src: "https://images.unsplash.com/photo-1523275335684-37898b6baf30?q=80&w=800&auto=format&fit=crop" },
-    { src: "https://images.unsplash.com/photo-1558655146-d09347e92766?q=80&w=800&auto=format&fit=crop" },
-    { src: "https://images.unsplash.com/photo-1614164185128-e4ec99c436d7?q=80&w=800&auto=format&fit=crop" },
-    { src: "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?q=80&w=800&auto=format&fit=crop" },
-    { src: "https://images.unsplash.com/photo-1526045612212-70caf35c14df?q=80&w=800&auto=format&fit=crop" },
+    { src: "Coffee Logo/Coffee brand/Bean Craft Brand Identity Board.png"},
+    { src: "Coffee Logo/Coffee brand/Crema House Retro Brand Board.png"},
+    { src: "Coffee Logo/Coffee brand/Dark Brew Coffee Brand Board.png"},
+    { src: "Coffee Logo/Coffee brand/Generated Image December 01, 2026 - 3_36PM.jpg",},
+    { src: "Coffee Logo/Coffee brand/Generated Image December 04, 2026 - 12_38PM.jpg",},
+    { src: "Coffee Logo/Coffee brand/Generated Image December 04, 2026 - 1_22PM.jpg",},
+    { src: "Coffee Logo/Coffee brand/Generated Image December 04, 2026 - 1_26PM.jpg",},
+    { src: "Coffee Logo/Coffee brand/OJAS Coffee Brand Identity Board.png",},
   ];
 
   // 3. Section 03: VISUAL SYSTEMS & TYPOGRAPHY
   const visualSystemsImages = [
-    { src: "https://images.unsplash.com/photo-1541701494587-cb58502866ab?q=80&w=800&auto=format&fit=crop" },
-    { src: "https://images.unsplash.com/photo-1497366811353-6870744d04b2?q=80&w=800&auto=format&fit=crop" },
-    { src: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=800&auto=format&fit=crop" },
-    { src: "https://images.unsplash.com/photo-1513519245088-0e12902e5a38?q=80&w=800&auto=format&fit=crop" },
-    { src: "https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?q=80&w=800&auto=format&fit=crop" },
+    { src: "GYM Logo/Generated Image December 04, 2026 - 7_30PM.jpg" },
+    { src: "GYM Logo/Generated Image December 04, 2026 - 4_08PM.jpg" },
+    { src: "GYM Logo/Generated Image December 04, 2026 - 6_05PM.jpg",},
+    { src: "GYM Logo/Gym Striker Brand Moodboard.png",},
+    { src: "GYM Logo/Lifeline Fitness Brand Moodboard.png",},
   ];
 
   // 4. Section 04: PACKAGING & PRINT COLLATERAL
